@@ -1,0 +1,30 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Testsigma BDD Test Suite" verbose="1" parallel="methods" thread-count="2">
+
+    <parameter name="browser" value="chrome"/>
+    <parameter name="env" value="staging"/>
+    <parameter name="headless" value="false"/>
+
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.testsigma.bdd.runners.SmokeTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="Regression Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.testsigma.bdd.runners.RegressionTestRunner"/>
+        </classes>
+    </test>
+
+</suite>

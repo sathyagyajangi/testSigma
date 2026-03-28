@@ -1,0 +1,25 @@
+# Maven
+target/
+!target/.gitkeep
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
+
+# Screenshots and reports (generated at runtime)
+target/screenshots/
+target/extent-reports/
+target/cucumber-reports/
+target/logs/
+
+# Secrets
+*.env
+secrets.properties
+
+# OS
+.DS_Store
+Thumbs.db
