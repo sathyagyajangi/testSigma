@@ -1,0 +1,15 @@
+2026-03-28 12:16:07.032 [main] INFO  com.testsigma.bdd.hooks.Hooks - ========================================
+2026-03-28 12:16:07.054 [main] INFO  com.testsigma.bdd.hooks.Hooks - START: Dashboard displays products after login
+2026-03-28 12:16:07.056 [main] INFO  com.testsigma.bdd.hooks.Hooks - Tags: [@dashboard, @regression, @smoke123]
+2026-03-28 12:16:07.056 [main] INFO  com.testsigma.bdd.hooks.Hooks - ========================================
+2026-03-28 12:16:07.056 [main] INFO  com.testsigma.bdd.utils.ConfigManager - Config loaded from: src/test/resources/config/config.properties
+2026-03-28 12:16:07.058 [main] INFO  com.testsigma.bdd.utils.DriverManager - Initializing WebDriver: browser=chrome, headless=false
+2026-03-28 12:16:09.255 [main] INFO  com.testsigma.bdd.utils.DriverManager - WebDriver initialized successfully: chrome
+2026-03-28 12:16:09.288 [main] INFO  com.testsigma.bdd.pages.LoginPage - Navigating to: https://www.saucedemo.com
+2026-03-28 12:16:10.832 [main] INFO  com.testsigma.bdd.pages.LoginPage - Entering username: standard_user
+2026-03-28 12:16:11.044 [main] INFO  com.testsigma.bdd.pages.LoginPage - Entering password
+2026-03-28 12:16:11.151 [main] INFO  com.testsigma.bdd.pages.LoginPage - Clicking login button
+2026-03-28 12:16:11.505 [main] INFO  com.testsigma.bdd.hooks.Hooks - ========================================
+2026-03-28 12:16:11.505 [main] INFO  com.testsigma.bdd.hooks.Hooks - END: Dashboard displays products after login | Status: PASSED
+2026-03-28 12:16:11.505 [main] INFO  com.testsigma.bdd.utils.DriverManager - Quitting WebDriver
+2026-03-28 12:16:12.260 [main] INFO  com.testsigma.bdd.hooks.Hooks - ========================================
